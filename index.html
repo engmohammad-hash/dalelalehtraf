@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مطبعة دليل الإحتراف</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header" id="top">
+        <div class="header-inner">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="./index.html" class="nav-link active" id="nav-home">الصفحة الرئيسية</a></li>
+                    <li><a href="./products.html" class="nav-link" id="nav-products">منتجاتنا</a></li>
+                    <li><a href="./index.html#about" class="nav-link" id="nav-about">من نحن</a></li>
+                    <li><a href="./index.html#why" class="nav-link" id="nav-why">لماذا نحن</a></li>
+                    <li><a href="./index.html#contact" class="nav-link" id="nav-contact">تواصل معنا</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+            <div class="header-brand">
+                <a href="./index.html" style="color:inherit;text-decoration:none;">مطبعة دليل الإحتراف</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-list">
+            <li><a href="./index.html" class="nav-link">الصفحة الرئيسية</a></li>
+            <li><a href="./products.html" class="nav-link">منتجاتنا</a></li>
+            <li><a href="./index.html#about" class="nav-link">من نحن</a></li>
+            <li><a href="./index.html#why" class="nav-link">لماذا نحن</a></li>
+            <li><a href="./index.html#contact" class="nav-link">تواصل معنا</a></li>
+        </ul>
+    </div>
+
+    <!-- Fixed Call Button (top-left) -->
+    <a href="tel:+966569512962" class="fixed-call-btn" title="اتصل بنا">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- ===== SECTION: Home ===== -->
+    <section class="page-section" id="home">
+        <div class="hero-section">
+            <div class="hero-overlay"></div>
+            <img src="https://mgx-backend-cdn.metadl.com/generate/images/1040032/2026-03-18/f62328bc-edbe-418a-a932-6e04a4ed5b05.png" alt="مطبعة دليل الإحتراف" class="hero-bg">
+            <div class="hero-content">
+                <h1 class="hero-title">مرحباً بك في مطبعة دليل الإحتراف<br><span>الجودة في كل طباعة</span></h1>
+                <p class="hero-desc">
+                    في مطبعة دليل الإحتراف، نقدم لك أفضل خدمات الطباعة بأعلى جودة وأسعار تنافسية. لدينا كل ما تحتاجه لنجاح أعمالك، تقنيات متطورة وفريق شغوف، نحن هنا لتقديم أفضل الحلول التي تجمع بين الإبداع والجودة التي تعكس ذوقك وطموحاتك في عالم الطباعة.
+                </p>
+                <div class="hero-btns">
+                    <a href="./products.html" class="btn-primary">استعرض منتجاتنا</a>
+                    <a href="#contact" class="btn-outline scroll-link">تواصل معنا</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-features">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-medal"></i></div>
+                        <h3>جودة ممتازة</h3>
+                        <p>أحدث تقنيات الطباعة وأفضل الخامات</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                        <h3>سرعة في التنفيذ</h3>
+                        <p>أسرع أوقات التسليم دون التضحية بالجودة</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-headset"></i></div>
+                        <h3>خدمة عملاء ممتازة</h3>
+                        <p>فريق متخصص لدعمك في أي وقت</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon"><i class="fas fa-truck"></i></div>
+                        <h3>توصيل لكل مكان</h3>
+                        <p>نوصل طلباتك لأي مكان في المملكة</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="home-showcase">
+            <div class="container">
+                <h2 class="section-title">أعمالنا المميزة</h2>
+                <img src="https://mgx-backend-cdn.metadl.com/generate/images/1040032/2026-03-18/966c088e-990a-4e5f-86ff-ac495f1279c1.png" alt="منتجاتنا" class="showcase-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: About ===== -->
+    <section class="page-section" id="about">
+        <div class="page-hero about-hero">
+            <div class="page-hero-overlay"></div>
+            <img src="https://mgx-backend-cdn.metadl.com/generate/images/1040032/2026-03-18/02659bf7-5cf5-4ce4-a8a0-b3d0467531d3.png" alt="من نحن" class="page-hero-bg">
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">مطبعة دليل الإحتراف - شريكك في النجاح 🔥</h1>
+            </div>
+        </div>
+        <div class="container page-content">
+            <div class="about-grid">
+                <div class="about-text">
+                    <p class="about-desc">
+                        مطبعة دليل الإحتراف هي إحدى الشركات الرائدة في مجال الطباعة في المملكة العربية السعودية. نحن نعمل بجد لتقديم خدمات طباعة مبتكرة وجودة استثنائية تلبي جميع احتياجات عملائنا. من الطباعة التجارية إلى الطباعة الشخصية، نحن نقدم لك تجربة طباعة احترافية تضمن لك النتائج التي تتوقعها وأكثر.
+                    </p>
+                    <p class="about-desc">
+                        نحن ملتزمون بتقديم أفضل الحلول لعملائنا مع الحفاظ على الجودة العالية، السرعة في التنفيذ، وأسعار تنافسية. سواء كنت صاحب مشروع تجاري أو فرداً بحاجة للطباعة الشخصية، نحن هنا لتلبية جميع احتياجاتك.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">+1000</span>
+                            <span class="stat-label">عميل راضٍ</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">+21</span>
+                            <span class="stat-label">خدمة طباعة</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">+10</span>
+                            <span class="stat-label">سنوات خبرة</span>
+                        </div>
+                    </div>
+                    <div class="about-nav-btns">
+                        <a href="./products.html" class="btn-primary">استعرض منتجاتنا</a>
+                        <a href="#contact" class="btn-outline scroll-link">تواصل معنا</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: Why Us ===== -->
+    <section class="page-section" id="why">
+        <div class="page-hero why-hero">
+            <div class="page-hero-overlay"></div>
+            <img src="https://mgx-backend-cdn.metadl.com/generate/images/1040032/2026-03-18/e4399bc6-dcb6-4975-b481-3ac68492dfd1.png" alt="لماذا نحن" class="page-hero-bg">
+            <div class="page-hero-content">
+                <h1 class="page-hero-title">لماذا تختار دليل الإحتراف؟</h1>
+            </div>
+        </div>
+        <div class="container page-content">
+            <p class="why-intro">نحن في مطبعة دليل الإحتراف نقدم لك الجودة العالية والسرعة في التسليم مع إمكانية التوصيل لأي مكان في المملكة العربية السعودية.</p>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-award"></i></div>
+                    <h3>جودة ممتازة</h3>
+                    <p>نستخدم أحدث تقنيات الطباعة وأفضل الخامات لضمان أعلى مستويات الجودة في كل منتج.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-tachometer-alt"></i></div>
+                    <h3>سرعة في التنفيذ</h3>
+                    <p>نلتزم بأسرع أوقات التسليم دون التضحية بالدقة والجودة.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-headset"></i></div>
+                    <h3>خدمة عملاء ممتازة</h3>
+                    <p>فريق متخصص لدعمك والإجابة على استفساراتك في أي وقت.</p>
+                </div>
+                <div class="why-card">
+                    <div class="why-icon"><i class="fas fa-shipping-fast"></i></div>
+                    <h3>خدمة توصيل</h3>
+                    <p>نوصل طلباتك إلى أي مكان في المملكة بشكل آمن وسريع.</p>
+                </div>
+            </div>
+            <div style="text-align:center; margin-top:40px;">
+                <a href="./products.html" class="btn-primary">استعرض منتجاتنا</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SECTION: Contact ===== -->
+    <section class="page-section" id="contact">
+        <div class="container page-content contact-page">
+            <div class="title-wrapper">
+                <h1 class="section-title-main">تواصل معنا اليوم للحصول على أفضل العروض!</h1>
+            </div>
+            <p class="section-subtitle" style="margin-top:8px;">إذا كنت ترغب في الحصول على المزيد من التفاصيل أو كنت بحاجة لتقديم طلب، لا تتردد في الاتصال بنا. نحن هنا لخدمتك!</p>
+            <div class="contact-btns">
+                <a href="https://wa.me/966569512962" target="_blank" class="contact-btn whatsapp-btn">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>واتساب</span>
+                </a>
+                <a href="tel:+966569512962" class="contact-btn call-btn">
+                    <i class="fas fa-phone"></i>
+                    <span>اتصل بنا</span>
+                </a>
+            </div>
+            <div class="contact-info">
+                <div class="contact-info-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+966 56 951 2962</span>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fab fa-whatsapp"></i>
+                    <span>متاح على واتساب</span>
+                </div>
+                <div class="contact-info-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>المملكة العربية السعودية</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                تم تصميم الموقع بواسطة
+                <a href="https://wa.me/963967373503" target="_blank" class="footer-link">eng mohammad</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966569512962" target="_blank" class="float-whatsapp" title="واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" title="الصعود للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // ===== HAMBURGER =====
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('mobileNav').classList.toggle('open');
+        });
+
+        // Close mobile nav on link click
+        document.querySelectorAll('.mobile-nav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileNav').classList.remove('open');
+            });
+        });
+
+        // ===== SMOOTH SCROLL for anchor links =====
+        document.querySelectorAll('a.scroll-link, a[href^="#"]').forEach(link => {
+            link.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href && href.startsWith('#') && href.length > 1) {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        const headerH = document.querySelector('.header').offsetHeight;
+                        const top = target.getBoundingClientRect().top + window.scrollY - headerH;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                }
+            });
+        });
+
+        // ===== SCROLL TO TOP =====
+        const scrollBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== ACTIVE NAV on scroll =====
+        const sections = document.querySelectorAll('.page-section');
+        const navLinks = document.querySelectorAll('.nav-list .nav-link');
+
+        function setActiveNav() {
+            let current = 'home';
+            const headerH = document.querySelector('.header').offsetHeight + 10;
+            sections.forEach(sec => {
+                if (window.scrollY >= sec.offsetTop - headerH) {
+                    current = sec.id;
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                const href = link.getAttribute('href');
+                if (
+                    (current === 'home' && (href === './index.html' || href === '#home')) ||
+                    href === ('#' + current) ||
+                    href === ('./index.html#' + current)
+                ) {
+                    link.classList.add('active');
+                }
+            });
+        }
+
+        window.addEventListener('scroll', setActiveNav);
+        setActiveNav();
+
+        // ===== HANDLE HASH ON LOAD =====
+        window.addEventListener('DOMContentLoaded', () => {
+            const hash = window.location.hash;
+            if (hash && hash.length > 1) {
+                setTimeout(() => {
+                    const target = document.querySelector(hash);
+                    if (target) {
+                        const headerH = document.querySelector('.header').offsetHeight;
+                        const top = target.getBoundingClientRect().top + window.scrollY - headerH;
+                        window.scrollTo({ top, behavior: 'smooth' });
+                    }
+                }, 100);
+            }
+        });
+    </script>
+</body>
+
+</html>

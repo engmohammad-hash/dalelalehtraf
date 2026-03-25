@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>منتجاتنا - مطبعة دليل الإحتراف</title>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        /* Override page-section padding for products standalone page */
+        .products-page-wrapper {
+            padding-top: var(--header-h);
+            min-height: 100vh;
+        }
+        .products-page-inner {
+            padding: 60px 24px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-inner">
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="./index.html" class="nav-link">الصفحة الرئيسية</a></li>
+                    <li><a href="./products.html" class="nav-link active">منتجاتنا</a></li>
+                    <li><a href="./index.html#about" class="nav-link">من نحن</a></li>
+                    <li><a href="./index.html#why" class="nav-link">لماذا نحن</a></li>
+                    <li><a href="./index.html#contact" class="nav-link">تواصل معنا</a></li>
+                </ul>
+                <button class="hamburger" id="hamburger" aria-label="القائمة">
+                    <span></span><span></span><span></span>
+                </button>
+            </nav>
+            <div class="header-brand">
+                <a href="./index.html" style="color:inherit;text-decoration:none;">مطبعة دليل الإحتراف</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-list">
+            <li><a href="./index.html" class="nav-link">الصفحة الرئيسية</a></li>
+            <li><a href="./products.html" class="nav-link active">منتجاتنا</a></li>
+            <li><a href="./index.html#about" class="nav-link">من نحن</a></li>
+            <li><a href="./index.html#why" class="nav-link">لماذا نحن</a></li>
+            <li><a href="./index.html#contact" class="nav-link">تواصل معنا</a></li>
+        </ul>
+    </div>
+
+    <!-- Fixed Call Button -->
+    <a href="tel:+966569512962" class="fixed-call-btn" title="اتصل بنا">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Main Content -->
+    <div class="products-page-wrapper">
+        <div class="container products-page-inner">
+            <div class="title-wrapper">
+                <h1 class="section-title-main">خدماتنا المتنوعة - طباعة لا مثيل لها</h1>
+            </div>
+            <p class="section-subtitle">نحن نقدم مجموعة واسعة من خدمات الطباعة التي تناسب مختلف الصناعات والأعمال. تشمل خدماتنا:</p>
+            <div class="products-grid" id="productsGrid"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                تم تصميم الموقع بواسطة
+                <a href="https://wa.me/963967373503" target="_blank" class="footer-link">eng mohammad</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/966569512962" target="_blank" class="float-whatsapp" title="واتساب">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop" title="الصعود للأعلى">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // ===== PRODUCTS DATA =====
+        const products = [
+            {
+                id: 1,
+                name: "طباعة بوكسات",
+                desc: "بوكسات مخصصة لعرض المنتجات أو الهدايا بطريقة فنية، مع طباعة دقيقة وجذابة على أعلى الخدمات.",
+                boldWord: "بوكسات",
+                image: "image/1.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة بوكسات. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 2,
+                name: "طباعة أكواب سيراميك - طباعة مج",
+                desc: "طباعة مجات سيراميك بأشكال وتصميمات مميزة، سواء للاستخدام الشخصي أو الهدايا الترويجية، مع ضمان الجودة العالية والألوان الثابتة.",
+                boldWord: "مجات سيراميك",
+                image: "image/2.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكواب سيراميك - طباعة مج. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 3,
+                name: "طباعة أكواب ورقية",
+                desc: "أكواب ورقية بتصميمات مبتكرة، مثالية للمناسبات، الحملات الترويجية، أو الاستخدامات اليومية، مع ضمان دقة الألوان وجودة المواد.",
+                boldWord: "طباعة أكواب ورقية",
+                image: "image/3.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكواب ورقية. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 4,
+                name: "طباعة أكياس مخصصة",
+                desc: "أكياس شحن وهدايا بتصميمات مبتكرة، مما يضيف قيمة لمنتجاتك ويساهم في الترويج لعلامتك التجارية.",
+                boldWord: "أكياس",
+                image: "image/4.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكياس مخصصة. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 5,
+                name: "طباعة أكياس قهوة",
+                desc: "أكياس مخصصة لتعبئة القهوة، سواء للمقاهي أو المتاجر، مع تصميمات تعكس هويتك التجارية. نقدم لك أكياس من مواد عالية الجودة تضمن بقاء القهوة طازجة.",
+                boldWord: "أكياس مخصصة لتعبئة القهوة",
+                image: "image/5.jpeg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكياس قهوة. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 6,
+                name: "طباعة أكياس قماش",
+                desc: "أكياس قماش مميزة لاستخدامات متعددة مثل أكياس التسوق، أكياس الهدايا، تصميمات فريدة مع خامات متينة تضمن لك أفضل جودة.",
+                boldWord: "أكياس قماش",
+                image: "image/6.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكياس قماش. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 7,
+                name: "طباعة بزنس كارد",
+                desc: "نقدم لك بزنس كارد احترافي يعكس هوية شركتك أو مشروعك. نعمل على تصميمات مبتكرة وأنيقة مع طباعة عالية الجودة لترك انطباع دائم عند عملائك.",
+                boldWord: "بزنس كارد",
+                image: "image/7.png",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة بزنس كارد. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 8,
+                name: "طباعة بطاقات آي دي",
+                desc: "نطبع كروت ID مخصصة للعاملين أو الزوار أو أعضاء المؤسسة. تتميز بالدقة في الطباعة، وتوفر خيارات مثل المغناطيسية أو الشرائح الذكية لضمان استخدام فعال وآمن.",
+                boldWord: "كروت ID",
+                image: "image/8.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة بطاقات آي دي. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 9,
+                name: "طباعة سيفتي",
+                desc: "طباعة سيفتي مخصصة لضمان سلامة مكان العمل باستخدام علامات تحذيرية.",
+                boldWord: "طباعة سيفتي",
+                image: "image/9.png",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة سيفتي. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 10,
+                name: "طباعة بروشورات",
+                desc: "بروشورات إعلانية لعرض منتجاتك أو خدماتك، بتصميم جذاب وجودة طباعة عالية لتسويق فعال.",
+                boldWord: "بروشورات",
+                image: "image/10.png",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة بروشورات. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 11,
+                name: "طباعة تقويم",
+                desc: "طباعة تقاويم مخصصة سواء كانت سنوية أو شهرية، مع خيارات تصميمات فريدة من نوعها.",
+                boldWord: "طباعة تقاويم",
+                image: "image/11.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة تقويم. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 12,
+                name: "طباعة فواتير",
+                desc: "طباعة فواتير احترافية لمختلف الأعمال، مع تخصيص الترقيم والتهيئة بما يتناسب مع متطلبات شركتك.",
+                boldWord: "طباعة فواتير",
+                image: "image/12.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة فواتير. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 13,
+                name: "طباعة أستيكرات",
+                desc: "أستيكرات مخصصة مع تصميمات مبتكرة لاحتياجاتك المختلفة، سواء للإعلانات أو الملصقات الشخصية أو التجارية. تقدم الأستيكرات حلولاً مثالية لتوسيع انتشار علامتك التجارية بطرق مبدعة وفعالة.",
+                boldWord: "طباعة أستيكرات",
+                image: "image/13.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أستيكرات. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 14,
+                name: "طباعة أكريلك",
+                desc: "طباعة على أكريلك لعمل لافتات، ديكورات، أو هدايا مخصصة مع ضمان قوة تحمل وجودة عالية.",
+                boldWord: "طباعة على أكريلك",
+                image: "image/14.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أكريلك. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 15,
+                name: "طباعة ملصقات السيارات",
+                desc: "طباعة ملصقات السيارات الإعلانية المتنقلة، مع تصميمات تلائم الهوية البصرية لعلامتك التجارية.",
+                boldWord: "طباعة ملصقات السيارات",
+                image: "image/15.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة ملصقات السيارات. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 16,
+                name: "طباعة رول أب",
+                desc: "طباعة رول أب لافتات قابلة للطي والنقل، مثالية للفعاليات والمعارض. توفر لك طريقة سهلة وفعالة لعرض منتجاتك أو خدماتك بشكل احترافي.",
+                boldWord: "رول أب",
+                image: "image/16.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة رول أب. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 17,
+                name: "طباعة أعلام",
+                desc: "طباعة أعلام بأحجام متنوعة وتصاميم مخصصة. الأعلام تعتبر من الأدوات الفعالة للترويج والظهور في المعارض، الفعاليات، أو الأماكن العامة.",
+                boldWord: "طباعة أعلام",
+                image: "image/17.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أعلام. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 18,
+                name: "طباعة بوب أب",
+                desc: "طباعة بوب أب لافتات ثلاثية الأبعاد تتميز بجاذبية عالية وتأثير بصري قوي. مثالية للاستخدام في المعارض أو الفعاليات التجارية لزيادة الظهور والوعي بعلامتك التجارية.",
+                boldWord: "طباعة بوب أب",
+                image: "image/18.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة بوب أب. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 19,
+                name: "طباعة تيشرت و كابات",
+                desc: "طباعة تصاميم مميزة سواء كنت بحاجة لتيشيرتات أو كابات للموظفين أو لتوزيعها كهدايا ترويجية. نحن نوفر لك خيارات متعددة من حيث الألوان والطباعة باستخدام أحدث التقنيات.",
+                boldWord: null,
+                image: "image/19.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة تيشرتات و كابات. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 20,
+                name: "طباعة أختام",
+                desc: "أختام مخصصة بجودة عالية ولكافة الاستخدامات مثل الأعمال المكتبية أو المؤسسات الحكومية. يمكن تخصيص الأختام بأشكال وأحجام مختلفة، مع خيارات يدوية أو أوتوماتيكية.",
+                boldWord: "أختام",
+                image: "image/20.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة أختام. أرجو تزويدي بالتفاصيل."
+            },
+            {
+                id: 21,
+                name: "طباعة كروت أفراح",
+                desc: "طباعة كروت أفراح مخصصة بتصميمات أنيقة وجودة عالية لتناسب ذوقك، مع إمكانية تخصيص الألوان والأنماط بما يتناسب مع مناسبتك.",
+                boldWord: "طباعة كروت أفراح",
+                image: "image/21.jpg",
+                waMsg: "مرحبا، أود الاستفسار عن خدمة: طباعة كروت أفراح. أرجو تزويدي بالتفاصيل."
+            }
+        ];
+
+        // ===== RENDER PRODUCTS =====
+        function renderProducts() {
+            const grid = document.getElementById('productsGrid');
+            if (!grid) return;
+
+            grid.innerHTML = products.map(p => {
+                let descHtml = p.desc;
+                if (p.boldWord) {
+                    const escaped = p.boldWord.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                    descHtml = p.desc.replace(
+                        new RegExp(escaped, 'g'),
+                        `<span class="bold-word">${p.boldWord}</span>`
+                    );
+                }
+                const waLink = `https://wa.me/966569512962?text=${encodeURIComponent(p.waMsg)}`;
+                return `
+                    <div class="product-card">
+                        <div class="product-img-wrap">
+                            <img src="${p.image}" alt="${p.name}">
+                        </div>
+                        <div class="product-body">
+                            <h3 class="product-name">${p.name}</h3>
+                            <p class="product-desc">${descHtml}</p>
+                            <a href="${waLink}" target="_blank" class="btn-order">
+                                <i class="fab fa-whatsapp"></i>
+                                اطلب الآن
+                            </a>
+                        </div>
+                    </div>
+                `;
+            }).join('');
+        }
+
+        // ===== HAMBURGER =====
+        document.getElementById('hamburger').addEventListener('click', () => {
+            document.getElementById('mobileNav').classList.toggle('open');
+        });
+
+        // Close mobile nav on link click
+        document.querySelectorAll('.mobile-nav .nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mobileNav').classList.remove('open');
+            });
+        });
+
+        // ===== SCROLL TO TOP =====
+        const scrollBtn = document.getElementById('scrollTop');
+        window.addEventListener('scroll', () => {
+            scrollBtn.classList.toggle('visible', window.scrollY > 300);
+        });
+        scrollBtn.addEventListener('click', () => {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // ===== INIT =====
+        document.addEventListener('DOMContentLoaded', () => {
+            renderProducts();
+        });
+    </script>
+</body>
+
+</html>
